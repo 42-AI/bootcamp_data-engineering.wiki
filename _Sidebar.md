@@ -1,10 +1,10 @@
 * [Home](https://github.com/42-AI/bootcamp_data-engineering/wiki)
 * **How to contribute ?**
-    * [Branches Organization](https://github.com/42-AI/bootcamp_data-engineering/wiki/Branches_organization)
+    * [Branches Organization](https://github.com/42-AI/bootcamp_data-engineering/wiki/Branches-organization)
     * Issues
     * Commits semantic
     * Pull/Merge requests
 * **Templates**
-    * [Day](https://github.com/42-AI/bootcamp_data-engineering/wiki/day_template)
+    * [Day](https://github.com/42-AI/bootcamp_data-engineering/wiki/Day-template)
     * Exercises
-    * [Pdf Builder compatible markdown syntax](https://github.com/42-AI/bootcamp_data-engineering/wiki/pdf_builder_synthax)
+    * [Pdf Builder compatible markdown syntax](https://github.com/42-AI/bootcamp_data-engineering/wiki/Pdf-Builder-syntax)
