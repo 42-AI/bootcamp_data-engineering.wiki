@@ -1,7 +1,7 @@
 The bootcamp branches respect the following organization.
 
 <p align="center">
-<img src="imgs/branch_organization.png" width="450">
+<img src="imgs/branch_organization.png" width="550">
 </p>
 
 There are 3 different levels of branches:
