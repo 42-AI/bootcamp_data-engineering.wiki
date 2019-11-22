@@ -6,5 +6,5 @@
     * Pull/Merge requests
 * **Templates**
     * [Day](https://github.com/42-AI/bootcamp_data-engineering/wiki/Day-template)
-    * Exercises
+    * [Exercise](https://github.com/42-AI/bootcamp_data-engineering/wiki/Exercise-template)
     * [Pdf Builder compatible markdown syntax](https://github.com/42-AI/bootcamp_data-engineering/wiki/Pdf-Builder-syntax)
