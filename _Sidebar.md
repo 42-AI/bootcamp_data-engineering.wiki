@@ -7,4 +7,4 @@
 * **Templates**
     * Day
     * Exercises
-    * Pdf Builder compatible markdown syntax
+    * [Pdf Builder compatible markdown syntax](https://github.com/42-AI/bootcamp_data-engineering/wiki/pdf_builder_synthax)
