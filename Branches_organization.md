@@ -1,5 +1,3 @@
-# Branches Organization
-
 The bootcamp branches respect the following organization.
 
 <p align="center">

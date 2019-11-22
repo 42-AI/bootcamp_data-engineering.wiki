@@ -1,5 +1,3 @@
-# Bootcamp Data Engineering
-
 Welcome to the Bootcamp Data-Engineering wiki! 🚀
 
 <p align="center">
