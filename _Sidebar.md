@@ -1,7 +1,7 @@
 * [Home](https://github.com/42-AI/bootcamp_data-engineering/wiki)
 * **How to contribute ?**
     * [Branches Organization](https://github.com/42-AI/bootcamp_data-engineering/wiki/Branches-organization)
-    * Issues
+    * [Issues](https://github.com/42-AI/bootcamp_data-engineering/wiki/Issues)
     * Commits semantic
     * Pull/Merge requests
 * **Templates**
