@@ -12,11 +12,11 @@ A first important rule for commits is that they **MUST** be atomic. An atomic ma
 
 All commits messages must be prefixed by a generic and frequently used keyword. I propose here a basic semantic for most commit messages :  
 
-* feat : "feat : finished exercise 00 of SQL day, close #2"
-* wip : "wip : starting exercise 01 of SQL day"
-* fix : "fix : fixed the SQL query "
-* refactor : "refactor : simplified the code example in exercise 03"
-* doc : "doc : added information linked to exercise 00" 
+* **feat** : `"feat : finished exercise 00 of SQL day, close #2"`
+* **wip** : `"wip : starting exercise 01 of SQL day"`
+* **fix** : `"fix : fixed the SQL query"`
+* **refactor** : `"refactor : simplified the code example in exercise 03"`
+* **doc** : `"doc : added information linked to exercise 00"` 
 
 This semantic can be modified if you feel the need but keep the good habit of putting keywords in front commit messages. Commit messages must clearly explain the commit content in few words. 
 
