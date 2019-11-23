@@ -47,7 +47,7 @@ You can assign yourself to an exercise issue, but check first if a person is alr
 
 ## Closing an issue (day)
 
-A issue can be closed in the issue panel but we prefer using commits with a specific syntax for that.
+An issue can be closed in the issue panel but we prefer using commits with a specific syntax for that.
 
 The following words assiociated with an issue will close the issue :
 * close
