@@ -5,7 +5,7 @@
 
 ## Atomic commits
 
-A first important rule for commits is that they **MUST** be atomic. An atomic may involve one or more files (if pictures are linked to an exercise can be a typical case) but only one feature. For instance, if you have finished 3 exercises and want to commit, three different commits must be done. 
+A first important rule for commits is that they **MUST** be atomic. An atomic commit may involve one or more files (if pictures are linked to an exercise can be a typical case) but only one feature. For instance, if you have finished 3 exercises and want to commit, three different commits must be done. 
 
 
 ## Commit message semantic
