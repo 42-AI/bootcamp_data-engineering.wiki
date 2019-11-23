@@ -11,7 +11,7 @@ As notions seen during this bootcamp can be complex, we **very strongly** advise
 * [Python](https://github.com/42-AI/bootcamp_python)
 * [Machine Learning](https://github.com/42-AI/bootcamp_machine-learning)
 
-The objective of this bootcamp some essential data-engineering notions during a week.
+The objective of this bootcamp is to learn some essential data-engineering notions during a week.
 
 ## About 42-AI
 
