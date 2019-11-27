@@ -6,7 +6,7 @@ When either an exercise or a day is finished, a merge request must be done (to m
 
 It should not be forgotten that to merge into :
 * dev you will need 2 reviews 
-* maste you will need 4 reviews
+* master you will need 4 reviews
 
 <p align="center">
 <img src="imgs/branch_organization.png" width="550">
