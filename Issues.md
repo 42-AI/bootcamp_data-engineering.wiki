@@ -62,7 +62,7 @@ The following words assiociated with an issue will close the issue :
 
 Here, there is an example :
 
-```
+```zsh
 git commit -m "fix : close #2"
 ```
 
