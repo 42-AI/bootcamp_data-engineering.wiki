@@ -15,4 +15,4 @@ The objective of this bootcamp is to learn some essential data-engineering notio
 
 ## About 42-AI
 
-42 Artificial Intelligence is a student association of the Paris campus of the school 42. It aims to foster the learning and the sharing of knowledge concerning artificial intelligence, by organizing various activities such as lectures and workshops.
+42 Artificial Intelligence is a student organization of the Paris campus of the school 42. Our purpose is to foster discussion, learning, and interest in the field of artificial intelligence, by organizing various activities such as lectures and workshops.
